@@ -1,0 +1,52 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GhostSignal</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#080c15;color:#edf6ff;font:16px Arial,sans-serif}header,section,footer{padding:28px max(5%,calc((100% - 1100px)/2))}header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid #24384a;gap:16px}.logo{font-size:27px;font-weight:900}b,.cyan,h3{color:#35d7ff}a{color:#35d7ff;text-decoration:none}nav a{margin:8px}.hero{text-align:center;padding:80px 20px;background:radial-gradient(ellipse at top,#143d56,transparent 75%)}h1{font-size:clamp(36px,6vw,64px);margin:20px 0}p{color:#a4b7ca;line-height:1.6}.button{display:inline-block;background:#35d7ff;color:#080c15;padding:14px 24px;border-radius:9px;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}.panel{background:linear-gradient(135deg,#142333,#0c1420);border:1px solid #263e52;border-radius:13px;padding:20px}.panel:hover{border-color:#35d7ff}.tag{color:#35d7ff;font-size:12px;letter-spacing:2px}input,select{padding:13px;background:#101d2c;color:white;border:1px solid #29465c;border-radius:9px}input{flex:1;min-width:150px}.controls{display:flex;gap:10px;flex-wrap:wrap}details,.day{padding:16px 0;border-bottom:1px solid #263e52}summary{cursor:pointer}.day{display:flex;justify-content:space-between}footer{text-align:center;border-top:1px solid #263e52}.flag{width:66px;height:44px;border-radius:4px;overflow:hidden}svg{display:block;width:100%;height:100%}</style></head><body><header><div class="logo">◈ Ghost<b>Signal</b></div><nav><a href="#catalog">Каталог</a><a href="#faq">FAQ</a><a href="#contact">Контакты</a></nav></header><div class="hero"><span class="tag">GHOSTSIGNAL / DIGITAL CATALOG</span><h1>Твой цифровой мир.<br><b>Новый уровень.</b></h1><p>Международный справочник телефонных кодов.<br>Технологии. Удобство. Безопасность.</p><a class="button" href="#catalog">Смотреть каталог ↓</a></div><section><div class="grid"><div class="panel"><h3>47</h3>Стран</div><div class="panel"><h3>14 дней</h3>Заявленная гарантия</div><div class="panel"><h3>15 минут</h3>Заявленное время ответа</div></div></section><section id="catalog"><span class="tag">01 / КАТАЛОГ</span><h2>Международные телефонные коды</h2><div class="controls"><input id="q" placeholder="Поиск страны или кода"><select id="r"><option value="">Все регионы</option><option>Европа</option><option>Америка</option><option>Азия</option><option>Африка</option><option>Океания</option></select></div><p id="count"></p><div class="grid" id="items"></div></section><section id="faq"><span class="tag">02 / FAQ</span><h2>Частые вопросы</h2><details open><summary>Что такое GhostSignal?</summary><p>Демонстрационный международный справочник телефонных кодов.</p></details><details><summary>Что такое 2FA?</summary><p>Дополнительный уровень защиты личного аккаунта.</p></details><details><summary>Какие способы оплаты предусмотрены?</summary><p>Информационный макет. Приём платежей не подключён.</p></details></section><section id="contact"><span class="tag">03 / КОНТАКТЫ</span><h2>Всегда на связи</h2><div class="grid"><div class="panel">Менеджер / связь<br><b>@Gh0stSigna1</b></div><div class="panel">Отзывы<br><b>@GhostSignal_fizit</b></div></div></section><section><span class="tag">04 / ОПЛАТА</span><h2>Способы оплаты</h2><div class="grid"><div class="panel">Банковская карта</div><div class="panel">Криптовалюта</div></div><p>Демонстрационный раздел. Платежи не подключены.</p></section><section><span class="tag">05 / ГАРАНТИИ</span><h2>Гарантийная поддержка</h2><div class="panel"><h3>14 дней</h3><p>Заявленный срок. Условия требуют уточнения.</p></div></section><section><span class="tag">06 / ГРАФИК РАБОТЫ</span><h2>Время работы</h2><div class="panel" id="days"></div><p>Время по Киеву. Заявленное время ответа — 15 минут в рабочие часы.</p></section><footer><div class="logo">◈ Ghost<b>Signal</b></div><p>© 2026 GhostSignal. Все права защищены.</p></footer><script>
+const data=`US|США|1|1
+DE|Германия|49|0
+GR|Греция|30|0
+NL|Нидерланды|31|0
+ES|Испания|34|0
+PL|Польша|48|0
+PT|Португалия|351|0
+RO|Румыния|40|0
+AT|Австрия|43|0
+SE|Швеция|46|0
+CY|Кипр|357|0
+BG|Болгария|359|0
+XK|Косово|383|0
+TR|Турция|90|2
+AU|Австралия|61|4
+NZ|Новая Зеландия|64|4
+AE|ОАЭ|971|2
+UA|Украина|380|0
+EG|Египет|20|3
+MA|Марокко|212|3
+DZ|Алжир|213|3
+LY|Ливия|218|3
+TG|Того|228|3
+NG|Нигерия|234|3
+ET|Эфиопия|251|3
+KE|Кения|254|3
+MG|Мадагаскар|261|3
+ZW|Зимбабве|263|3
+ZA|ЮАР|27|3
+SV|Сальвадор|503|1
+CR|Коста-Рика|506|1
+MX|Мексика|52|1
+CU|Куба|53|1
+AR|Аргентина|54|1
+CL|Чили|56|1
+CO|Колумбия|57|1
+EC|Эквадор|593|1
+MY|Малайзия|60|2
+PH|Филиппины|63|2
+VN|Вьетнам|84|2
+LA|Лаос|856|2
+PK|Пакистан|92|2
+AF|Афганистан|93|2
+MM|Мьянма|95|2
+SY|Сирия|963|2
+YE|Йемен|967|2
+IL|Израиль|972|2`.split('\n').map(x=>x.split('|'));
+const R='#ce1126',W='white',B='#003399',G='#00843d',Y='#ffce00',K='#111';const rect=(x,y,w,h,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`,circle=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`,h=(...a)=>a.map((c,i)=>rect(0,i*60/a.length,90,60/a.length,c)).join(''),v=(...a)=>a.map((c,i)=>rect(i*90/a.length,0,90/a.length,60,c)).join(''),star=(x,y,r,c)=>`<polygon fill="${c}" points="${Array.from({length:10},(_,i)=>{let a=i*Math.PI/5-Math.PI/2,t=i%2?r*.382:r;return `${x+Math.cos(a)*t},${y+Math.sin(a)*t}`}).join(' ')}"/>`,tri=c=>`<path d="M0 0L45 30L0 60Z" fill="${c}"/>`,cres=(bg,x,y)=>circle(x,y,15,W)+circle(x+6,y-3,13,bg);const union=`<g transform="scale(.48)">${h(B)}<path d="M0 0L90 60M90 0L0 60" stroke="white" stroke-width="10"/><path d="M0 0L90 60M90 0L0 60" stroke="${R}" stroke-width="4"/>${rect(38,0,14,60,W)+rect(0,23,90,14,W)+rect(42,0,6,60,R)+rect(0,27,90,6,R)}</g>`;
+const flags={US:h(...Array.from({length:13},(_,i)=>i%2?W:'#b22234'))+rect(0,0,36,32.3,'#3c3b6e')+Array.from({length:9},(_,r)=>Array.from({length:r%2?5:6},(_,c)=>star(3+c*6+r%2*3,2+r*3.5,1.3,W)).join('')).join(''),DE:h(K,'#dd0000',Y),GR:h(B,W,B,W,B,W,B,W,B)+rect(0,0,33.3,33.3,B)+rect(13.3,0,6.7,33.3,W)+rect(0,13.3,33.3,6.7,W),NL:h('#ae1c28',W,'#21468b'),ES:h(R,Y,Y,R)+rect(24,23,9,15,R),PL:h(W,R),PT:h(R)+rect(0,0,36,60,G)+circle(36,30,11,Y)+rect(32,23,8,13,W),RO:v(B,Y,R),AT:h(R,W,R),SE:h('#006aa7')+rect(27,0,9,60,Y)+rect(0,25.5,90,9,Y),CY:h(W)+'<path d="M22 33L38 22L54 25L74 13L60 34L43 40Z" fill="#d57800"/><path d="M30 44Q45 55 60 44" fill="none" stroke="green" stroke-width="3"/>',BG:h(W,G,R),XK:h('#244aa5')+'<path d="M36 19L55 22L62 35L47 48L30 37Z" fill="#d0a650"/>'+Array.from({length:6},(_,i)=>star(23+i*9,12-Math.sin(i*Math.PI/5)*5,4,W)).join(''),TR:h(R)+cres(R,34,30)+star(57,30,9,W),AU:h('#012169')+union+star(23,45,8,W)+star(68,12,5,W)+star(79,29,5,W)+star(60,33,5,W)+star(72,48,6,W),NZ:h('#012169')+union+[[66,12],[78,26],[58,30],[69,48]].map(([x,y])=>star(x,y,6,W)+star(x,y,4,R)).join(''),AE:h(G,W,K)+rect(0,0,22,60,R),UA:h('#0057b7','#ffd700'),EG:h(R,W,K)+rect(40,24,10,12,'#c6a348'),MA:h('#c1272d')+'<path d="M45 15L54 43L30 26L60 26L36 43Z" fill="none" stroke="green" stroke-width="2.5"/>',DZ:v(G,W)+circle(45,30,15,R)+circle(50,30,12,W)+star(55,30,8,R),LY:h(R,K,K,G)+cres(K,42,30)+star(58,30,6,W),TG:h(G,Y,G,Y,G)+rect(0,0,36,36,R)+star(18,18,12,W),NG:v(G,W,G),ET:h(G,Y,R)+circle(45,30,17,B)+star(45,30,12,Y),KE:h(K,W,R,W,G)+'<ellipse cx="45" cy="30" rx="8" ry="21" fill="#ce1126" stroke="white" stroke-width="2"/>',MG:h(R,G)+rect(0,0,30,60,W),ZW:h(G,Y,R,K,R,Y,G)+tri(W)+star(16,30,9,R)+circle(16,30,4,Y),ZA:h(R,B)+'<path d="M0 0L40 30L0 60M40 30H90" fill="none" stroke="white" stroke-width="20"/><path d="M0 0L40 30L0 60M40 30H90" fill="none" stroke="green" stroke-width="12"/><path d="M0 9L29 30L0 51Z" fill="gold"/><path d="M0 15L21 30L0 45Z" fill="black"/>',SV:h(B,W,B)+circle(45,30,6,G),CR:h(B,W,R,R,W,B),MX:v(G,W,R)+circle(45,30,7,'#84633c'),CU:h(B,W,B,W,B)+tri(R)+star(15,30,10,W),AR:h('#74acdf',W,'#74acdf')+circle(45,30,7,'#eab52b'),CL:h(W,R)+rect(0,0,30,30,B)+star(15,15,10,W),CO:rect(0,0,90,30,Y)+rect(0,30,90,15,B)+rect(0,45,90,15,R),EC:rect(0,0,90,30,Y)+rect(0,30,90,15,B)+rect(0,45,90,15,R)+circle(45,30,7,'#84633c'),MY:h(...Array.from({length:14},(_,i)=>i%2?W:R))+rect(0,0,45,34,B)+circle(17,17,12,Y)+circle(22,15,10,B)+star(33,17,10,Y),PH:h(B,R)+tri(W)+circle(17,30,7,Y)+star(5,8,4,Y)+star(5,52,4,Y)+star(36,30,4,Y),VN:h(R)+star(45,30,20,Y),LA:h(R,B,B,R)+circle(45,30,12,W),PK:h('#01411c')+rect(0,0,22,60,W)+cres('#01411c',54,32)+star(66,17,7,W),AF:v(K,R,G)+circle(45,30,10,W)+circle(45,30,8,R),MM:h(Y,G,R)+star(45,30,24,W),SY:h(G,W,K)+star(25,30,7,R)+star(45,30,7,R)+star(65,30,7,R),YE:h(R,W,K),IL:h(W)+rect(0,8,90,6,'#0038b8')+rect(0,46,90,6,'#0038b8')+'<path d="M45 17L34 36H56Z M45 43L34 24H56Z" stroke="#0038b8" stroke-width="2" fill="none"/>'};
+const $=id=>document.getElementById(id),regions=['Европа','Америка','Азия','Африка','Океания'];function render(){let q=$('q').value.toLowerCase().trim(),r=$('r').value,a=data.filter(x=>(!r||regions[x[3]]===r)&&(!q||x[1].toLowerCase().includes(q)||('+'+x[2]).includes(q)||x[0].toLowerCase().includes(q)));$('count').textContent=`Показано: ${a.length} из ${data.length}`;$('items').innerHTML=a.map(x=>`<div class="panel"><div class="flag"><svg viewBox="0 0 90 60" role="img" aria-label="${x[1]}">${flags[x[0]]}</svg></div><h3>+${x[2]}</h3>${x[1]}</div>`).join('')||'<p>Ничего не найдено</p>'} $('q').oninput=render;$('r').onchange=render;$('days').innerHTML=['Понедельник','Вторник','Среда','Четверг','Пятница','Суббота','Воскресенье'].map((d,i)=>`<div class="day">${d}<b>${i===6?'Выходной':'10:00 — 20:00'}</b></div>`).join('');render();
+</script></body></html>
